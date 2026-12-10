@@ -3,7 +3,7 @@
  "package": "translationstring",
  "version": "1.0.0",
  "title": "مكتبة translationstring للغة APL",
- "description": "مكتبة translationstring للغة APL. كلمات عربية للغة APL تلف حزمة translationstring.",
+ "description": "نصوص مترجمة مع تعدد الصيغ بأسماء عربية: الجمع والترجمة.",
  "entry": "translationstring_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
